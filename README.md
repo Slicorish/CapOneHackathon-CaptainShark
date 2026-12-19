@@ -2,7 +2,7 @@
 
 Captain Shark is a personal finance web app built with React. It is an early-stage project: the routing, navigation bar and landing page are in place, and the Login/Register and Captain Shark pages are placeholders for now.
 
-> Built as a hackathon project for Capital One's Black Hispanic Tech Summit, in the Full Stack & Leveraging AI track.
+> Built as a hackathon project for Capital One's Black Hispanic Tech Summit, in the Full Stack & Leveraging AI track. Placed 3rd out of 10 teams
 
 ## Built with
 
